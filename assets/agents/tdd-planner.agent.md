@@ -81,7 +81,7 @@ Do not prescribe abstractions or mocks that the repository does not need.
 
 ### 6. Write the scratchpad
 
-Populate a complete `## Test Design` using the [scratchpad schema](../skills/scratchpad/SCRATCHPAD_SCHEMA.md). Set it to `complete` only when it contains:
+Populate `## Test Design` using the [scratchpad schema](../skills/scratchpad/SCRATCHPAD_SCHEMA.md), keeping its status `in-progress` until user approval is recorded in `## Approval Log`. Set it to `complete` only after that approval and after it contains:
 
 - requirement reference and summary;
 - acceptance-criterion-to-test mapping;
