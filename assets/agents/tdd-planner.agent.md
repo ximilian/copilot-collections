@@ -122,7 +122,7 @@ Write the durable plan to the scratchpad's `## Test Design` section and present 
 
 ```markdown
 ## Test Design
-Status: complete
+Status: in-progress
 Requirement: [requirement reference or summary]
 
 ### Acceptance Criteria & Test Mapping
