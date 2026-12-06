@@ -22,7 +22,7 @@ Choose the identifier in this order:
 3. A short user-approved descriptive identifier.
 4. A timestamp in `YYYYMMDD-HHMMSS` form when no stable identifier exists.
 
-Do not infer a tracker-specific format. Pass the exact repository-relative path in every handoff and use that path instead of rediscovering the file from the branch.
+For identifiers from any source, preserve the original reference and its native format in the scratchpad content, not necessarily in the filename. Before constructing the filename, percent-encode every identifier character except ASCII letters, digits, `.`, `_`, and `-` (including encoding `%`, `/`, and `\`), so the identifier is a single filename component. Do not infer a tracker-specific format. Pass the exact repository-relative path in every handoff and use that path instead of rediscovering the file from the branch.
 
 ## Required structure
 
