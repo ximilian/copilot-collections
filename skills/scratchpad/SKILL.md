@@ -18,7 +18,7 @@ Store one file per work item at:
 Choose the identifier in this order:
 
 1. An explicit identifier supplied by the user or upstream agent.
-2. A reference found in the requirement or branch name, preserving the project's native format.
+2. A reference found in the requirement or branch name.
 3. A short user-approved descriptive identifier.
 4. A timestamp in `YYYYMMDD-HHMMSS` form when no stable identifier exists.
 
